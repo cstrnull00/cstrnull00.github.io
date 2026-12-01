@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29T23:35:15.584Z",
+  "updated": "2026-12-01T08:15:15.540Z",
   "minMinutes": 120,
   "ownedGames": 114,
   "listedGames": 80,
-  "totalMinutes": 211480,
+  "totalMinutes": 212140,
   "games": [
     {
       "appid": 1158310,
@@ -251,6 +251,13 @@
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/620/25a5a16b2423bf7487ac5340b5b0948cef48c5f8.jpg"
     },
     {
+      "appid": 4128400,
+      "name": "eBaseball™: PRO SPIRIT",
+      "minutes": 1053,
+      "lastPlayed": "2026-12-01T08:07:37.000Z",
+      "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4128400/ebb091eafe886097f774de50e38e1fb30c1d6cd8.jpg"
+    },
+    {
       "appid": 201870,
       "name": "Assassin's Creed Revelations",
       "minutes": 995,
@@ -410,13 +417,6 @@
       "minutes": 404,
       "lastPlayed": "2020-12-07T12:09:51.000Z",
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/33230/0492d8ee860ac99168e46efeb003029c3224cb38.jpg"
-    },
-    {
-      "appid": 4128400,
-      "name": "eBaseball™: PRO SPIRIT",
-      "minutes": 393,
-      "lastPlayed": "2026-09-18T03:36:10.000Z",
-      "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4128400/ebb091eafe886097f774de50e38e1fb30c1d6cd8.jpg"
     },
     {
       "appid": 1363080,

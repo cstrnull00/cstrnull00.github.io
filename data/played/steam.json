@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-01T08:15:15.540Z",
+  "updated": "2026-12-02T14:45:23.804Z",
   "minMinutes": 120,
   "ownedGames": 114,
   "listedGames": 80,
-  "totalMinutes": 212140,
+  "totalMinutes": 212449,
   "games": [
     {
       "appid": 1158310,
@@ -216,6 +216,13 @@
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2139460/e1c29227c162232120c15edcf282df61ee35f091.jpg"
     },
     {
+      "appid": 4128400,
+      "name": "eBaseball™: PRO SPIRIT",
+      "minutes": 1362,
+      "lastPlayed": "2026-12-02T07:54:47.000Z",
+      "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4128400/ebb091eafe886097f774de50e38e1fb30c1d6cd8.jpg"
+    },
+    {
       "appid": 1859910,
       "name": "Legend of Mortal",
       "minutes": 1302,
@@ -249,13 +256,6 @@
       "minutes": 1067,
       "lastPlayed": "2020-02-13T02:34:55.000Z",
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/620/25a5a16b2423bf7487ac5340b5b0948cef48c5f8.jpg"
-    },
-    {
-      "appid": 4128400,
-      "name": "eBaseball™: PRO SPIRIT",
-      "minutes": 1053,
-      "lastPlayed": "2026-12-01T08:07:37.000Z",
-      "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4128400/ebb091eafe886097f774de50e38e1fb30c1d6cd8.jpg"
     },
     {
       "appid": 201870,

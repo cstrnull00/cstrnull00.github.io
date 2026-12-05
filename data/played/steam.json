@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03T19:11:52.201Z",
+  "updated": "2026-12-05T00:26:47.613Z",
   "minMinutes": 120,
   "ownedGames": 114,
   "listedGames": 80,
-  "totalMinutes": 212449,
+  "totalMinutes": 212717,
   "games": [
     {
       "appid": 1158310,
@@ -188,6 +188,13 @@
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/3751260/49fefdf2ae0e6171985509acec890b756cedc694.jpg"
     },
     {
+      "appid": 4128400,
+      "name": "eBaseball™: PRO SPIRIT",
+      "minutes": 1630,
+      "lastPlayed": "2026-12-04T09:17:23.000Z",
+      "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4128400/ebb091eafe886097f774de50e38e1fb30c1d6cd8.jpg"
+    },
+    {
       "appid": 779340,
       "name": "Total War: THREE KINGDOMS",
       "minutes": 1598,
@@ -214,13 +221,6 @@
       "minutes": 1473,
       "lastPlayed": "2026-08-06T04:23:34.000Z",
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2139460/e1c29227c162232120c15edcf282df61ee35f091.jpg"
-    },
-    {
-      "appid": 4128400,
-      "name": "eBaseball™: PRO SPIRIT",
-      "minutes": 1362,
-      "lastPlayed": "2026-12-02T07:54:47.000Z",
-      "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4128400/ebb091eafe886097f774de50e38e1fb30c1d6cd8.jpg"
     },
     {
       "appid": 1859910,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:16:12.976Z",
+  "updated": "2026-12-11T08:47:43.323Z",
   "minMinutes": 120,
   "ownedGames": 114,
   "listedGames": 80,
@@ -329,7 +329,7 @@
     },
     {
       "appid": 8870,
-      "name": "BioShock Infinite",
+      "name": "BioShock Infinite: Legacy Edition",
       "minutes": 630,
       "lastPlayed": "2017-06-20T12:47:06.000Z",
       "icon": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/8870/4ebaf5f9ee74f50152f7ff361debef7553fa0e4e.jpg"

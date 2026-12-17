@@ -1,11 +1,11 @@
 {
   "platform": "psn",
-  "updated": "2026-12-16T23:40:42.406Z",
+  "updated": "2026-12-17T21:40:30.909Z",
   "minMinutes": 120,
   "ownedGames": 65,
   "listedGames": 46,
   "unknownDuration": 0,
-  "totalMinutes": 123357,
+  "totalMinutes": 123401,
   "games": [
     {
       "titleId": "PPSA27360_00",
@@ -77,8 +77,8 @@
     {
       "titleId": "PPSA08340_00",
       "name": "마블 스파이더맨 2",
-      "minutes": 4205,
-      "lastPlayed": "2026-12-16T09:29:29.260000Z",
+      "minutes": 4233,
+      "lastPlayed": "2026-12-17T06:11:16.840000Z",
       "icon": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1300/5a52270c8384a851164c66a3c4ab28f7c43e1691c69e22f4.png",
       "category": "ps5_native_game",
       "conceptId": "10002456"
@@ -354,8 +354,8 @@
     {
       "titleId": "PPSA01325_00",
       "name": "ASTRO's PLAYROOM",
-      "minutes": 663,
-      "lastPlayed": "2024-11-18T23:43:47.100000Z",
+      "minutes": 679,
+      "lastPlayed": "2026-12-17T06:27:33.830000Z",
       "icon": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1908/3d17c33239dab88c7e2f24af50140b3f6fa555e6030d5704.png",
       "category": "ps5_native_game",
       "conceptId": "10000229"

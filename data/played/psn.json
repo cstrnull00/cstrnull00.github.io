@@ -1,11 +1,11 @@
 {
   "platform": "psn",
-  "updated": "2026-12-25T22:21:44.875Z",
+  "updated": "2026-12-26T21:15:57.434Z",
   "minMinutes": 120,
   "ownedGames": 65,
   "listedGames": 46,
   "unknownDuration": 0,
-  "totalMinutes": 123401,
+  "totalMinutes": 123430,
   "games": [
     {
       "titleId": "PPSA27360_00",
@@ -77,8 +77,8 @@
     {
       "titleId": "PPSA08340_00",
       "name": "마블 스파이더맨 2",
-      "minutes": 4233,
-      "lastPlayed": "2026-12-17T06:11:16.840000Z",
+      "minutes": 4262,
+      "lastPlayed": "2026-12-26T04:11:19.600000Z",
       "icon": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1300/5a52270c8384a851164c66a3c4ab28f7c43e1691c69e22f4.png",
       "category": "ps5_native_game",
       "conceptId": "10002456"
